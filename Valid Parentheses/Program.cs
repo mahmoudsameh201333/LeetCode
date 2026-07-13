@@ -1,40 +1,35 @@
 ﻿public class program
 {
-    public static void Main(string[] args)
+    public static bool IsValid(string s)
     {
-        Solution solution = new Solution();
-        Console.WriteLine(solution.IsValid("([])"));
-    }
-    public class Solution
-    {
-        public bool IsValid(string s)
-        {
-            Dictionary<char, char> map = new Dictionary<char, char> {
+        Stack<char> stack = new Stack<char>();
+        Dictionary<char, char> pairs = new Dictionary<char, char> {
             { ')', '(' },
-            { '}', '{' },
-            { ']', '[' }
+            { ']', '[' },
+            { '}', '{' }
         };
 
-            Stack<char> stack = new Stack<char>();
-
-            foreach (char c in s)
+        foreach (char c in s)
+        {
+            if (c == '(' || c == '[' || c == '{')
             {
-                if (map.ContainsKey(c))
+                stack.Push(c);
+            }
+            else
+            {
+                if (stack.Count == 0 || stack.Pop() != pairs[c])
                 {
-                    char topelem = c;
-                    if (topelem != map[c])
-                    {
-                        return false;
-                    }
-
-
-
-
-
+                    return false;
                 }
-                else { stack.Push(c); }
-                return false;
             }
         }
+
+        return stack.Count == 0;
+    }
+
+public static void Main(string[] args)
+    {
+
+        Console.WriteLine(IsValid("([])"));
     }
 }

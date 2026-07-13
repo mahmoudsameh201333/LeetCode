@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11723.231
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Two Sum", "Two Sum\Two Sum.csproj", "{9EE69B6A-9966-4AAE-8195-F6092085ECD9}"
 EndProject
@@ -12,6 +12,19 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Longest Common Prefix", "Longest Common Prefix\Longest Common Prefix.csproj", "{431C4325-D813-47E3-BB40-8D5178FC413E}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Valid Parentheses", "Valid Parentheses\Valid Parentheses.csproj", "{7AE04AE7-8E17-4B17-93F0-8DDFB4FFF31A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{08A1FCA6-0048-4F6E-944F-DC73F8B6BF07}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rank Transform of an Array", "Rank Transform of an Array\Rank Transform of an Array.csproj", "{FCF5C5F0-8478-4258-BF84-934BBB07BC41}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Longest Balanced Substring II", "Longest Balanced Substring II\Longest Balanced Substring II.csproj", "{D1CBA24B-34CA-4008-B8B2-4EBFD3B4D058}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Remove Duplicates from Sorted Array", "Remove Duplicates from Sorted Array\Remove Duplicates from Sorted Array.csproj", "{20ECD619-F039-4E11-A4AE-A516D5534AD0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Remove Element", "Remove Element\Remove Element.csproj", "{12D75E99-ADA1-43C8-A096-8BB50BA0E6D4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +52,22 @@ Global
 		{7AE04AE7-8E17-4B17-93F0-8DDFB4FFF31A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7AE04AE7-8E17-4B17-93F0-8DDFB4FFF31A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7AE04AE7-8E17-4B17-93F0-8DDFB4FFF31A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCF5C5F0-8478-4258-BF84-934BBB07BC41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCF5C5F0-8478-4258-BF84-934BBB07BC41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCF5C5F0-8478-4258-BF84-934BBB07BC41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCF5C5F0-8478-4258-BF84-934BBB07BC41}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1CBA24B-34CA-4008-B8B2-4EBFD3B4D058}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1CBA24B-34CA-4008-B8B2-4EBFD3B4D058}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1CBA24B-34CA-4008-B8B2-4EBFD3B4D058}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1CBA24B-34CA-4008-B8B2-4EBFD3B4D058}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20ECD619-F039-4E11-A4AE-A516D5534AD0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20ECD619-F039-4E11-A4AE-A516D5534AD0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20ECD619-F039-4E11-A4AE-A516D5534AD0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20ECD619-F039-4E11-A4AE-A516D5534AD0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12D75E99-ADA1-43C8-A096-8BB50BA0E6D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12D75E99-ADA1-43C8-A096-8BB50BA0E6D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12D75E99-ADA1-43C8-A096-8BB50BA0E6D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12D75E99-ADA1-43C8-A096-8BB50BA0E6D4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
